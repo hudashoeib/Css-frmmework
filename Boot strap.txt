@@ -1,0 +1,106 @@
+Install Boot Starp:
+==================
+
+in index.html : in the head :
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+
+
+2- at the terminal:
+
+npm i bootstrap --legacy-peers-deps
+
+=========================================================================================================================================================================================
+2nd : to import bootStarp icons & examples documents :
+
+npm install bootstrap-icons --legacy-peers-deps
+
+2- in main.jsx :
+import "bootstrap-icons/font/bootstrap-icons.css";
+import "bootstrap/dist/js/bootstrap.bundle.min.js";
+import "bootstrap/dist/css/bootstrap.min.css";
+
+3- copy any icon you want now
+
+4- for copy BS examples :
+create a folder in your project  and create MyExample.jsx then add the css file of your example in the folder and import it to thejsx file
+
+5- then copy the file.html to chat gpt and ask it how to use it in your react jsx file or convert it 1st to
+jsx then ask chat gpt how to edit it to be suitable with ur jsx file
+
+==============
+Edit Icons:
+1-fisrt work on the class of icon::before {
+transform: scaleX(1-6*) To stretch the icon horizontally
+font-size: to increase the size}
+
+add class btn to the icon to remove the background of the icon or put the icon inside a button then give the button class btn
+
+note2: we can change the icon shape after click by change the content of the icon
+
+ cost toggle-sideBar = () => {side-bar.classList.toggle("small-sideBar")}
+
+
+.small-sideBar .icon::before {
+content:/f43c/}
+
+
+============
+Css grid : 
+==========
+1st give the container grid
+
+ <div class="g-col-6">6 of 12</div>  //width:50% (1/2)
+      <div class="g-col-4">4 of 12</div>  //width:33,333% (1/3)
+ <div class="g-col-12">6 of 12</div> // width:100%
+class "col" : will distribute the elements equally 
+
+==To adjust the no of cloumn and gap as you want:<div class="grid text-center" style="--bs-columns: 10; --bs-gap: 1rem;">
+to adjust only raw gap : row-gap: 0;
+  
+===============
+css row (easier one )
+
+Note : adjust the icons 1st on small screen then inc screensize gradually
+
+=========
+
+1st give the container row , gx-* , gy-* , g-*
+
+ <div class="col-6">6 of 12</div>  //width:50%
+      <div class="col-4">4 of 12</div>  //width:33,333%
+ <div class="col-12">6 of 12</div> // width:100%
+class="col" : distibute them in equal space of the total width of the parent
+
+Note :  
+<div class="col-12 col-md-6">6 of 12</div>
+that is means it in medium screen and above (larger) it will take 50%width
+but in small screen it will take 100% 
+so if you dont mention the type of screen it will apply automatically on the small one
+
+
+
+to adjust the gap horizontally : gx-* 
+
+to adjust the gap vertically : gy-* 
+ *:1-5
+
+
+=======================================================================================
+
+nav bar offcanvas 
+================
+: the sandwish side bar that appear  in mobile screen
+      
+===========================================================================================
+tooltips: 
+===========
+
+small msg that dispaly when hover on a link 
+
+by add this attribute to the link or button
+
+data-bs-toggle="tooltip" data-bs-title="write here the hint msg"

@@ -1,0 +1,113 @@
+1- Transform : (rotate -scale تكبير او تصغير - translate تحريك )
+=============
+ 
+1-rotate (..deg)
+transform: rotate(..deg)
+
+
+2- translate:(..px)
+transform: translate(x , y )
+transform: translate(100px , 100px )
+transform: translate(-100px , -100px)
+x: from Lt to Rt and viceVerca by minus (-)
+y: from top to bottom and viceVerca by minus (-)
+
+3- scale: need only num(1 , 2 , 3)
+transform: scale (o.5) shrink to half
+
+transform: scale (2) increase insiza to double (in all sides vertical and horizontal)
+
+transform: scale (x , y) you can give it 2 values on x and y axis
+ex:
+transform: scale (2 , 0)
+means it will expand 2 times horizotally only with no exapnd vertically 
+
+
+=====================================================================
+
+2- Transision :
+==============
+
+must be write to the object to give it smooth transform
+better to write it in the main object 
+ex :
+.object{
+  transition: all 1.5s ease;}
+
+ .object:hover {
+transform: rotate(360deg);
+}
+
+
+======================================================================================
+
+animation 
+==============
+=============
+ex of easy appear of object or popupmsg
+
+.object {
+  animation: mymove 0.8s;}
+
+@keyframes mymove {
+  0% {
+    scale: 0;
+    transform: translateY(-100vh); // appear from bottom to top
+  }
+  100% {
+    scale: 1;
+    transform: translateY(0);
+  }
+}
+====================================================================
+
+
+ex2 : of bubbly view of an object (vibrating all the time from corners and padding):
+1st : 0% & 100% must be the same
+2nd change only in the between
+
+@keyframes headerzz {
+  0% {
+    border-radius: 10px 100px;
+    padding: 10px 20px;
+  }
+  50% {
+    border-radius: 50px 200px;
+    padding: 15px 27px;
+  }
+  70% {
+    border-radius: 30px 150px;
+    padding: 12px 23px;
+  }
+
+ 100% {
+    border-radius: 10px 100px;
+    padding: 10px 20px;
+  }
+}
+
+header{
+ animation: headerzz 2s infinite ease-in-out;
+}}
+
+=====================================================================
+
+ex3 : easy fade in and out  Text (increase opacity gradually)
+@keyframes welcomezz {
+  0% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+

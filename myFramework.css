@@ -1,0 +1,173 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.center {
+  text-align: center;
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin: auto;
+}
+.para {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.visible-sm,
+.visible-md,
+.visible-lg {
+  display: none;
+}
+
+.classic-list {
+  margin: 0;
+  list-style: none;
+  padding: 0;
+}
+/* // Make the image responsive by keep it in a div with and give the img class image
+then give the div the width you want in the page  */
+.image-responsive {
+  width: 100%;
+
+  display: block;
+}
+/* optional classes for image added to the .image-responsive  img */
+.img-rounded {
+  border-radius: 8px;
+}
+.img-circle {
+  border-radius: 50%;
+}
+.img-thumbnail {
+  border: 1px solid #ddd;
+  padding: 4px;
+  border-radius: 4px;
+}
+/* Must be Added to an empty div after every use of float in the above div  */
+.clearfix {
+  clear: both;
+}
+
+/*============================= Notes=========================================== */
+/*1- Parent and call its child */
+
+/* to mention one item in the list  by many ways :*/
+.classic-list li:first-of-type {
+  font-weight: bold;
+  color: blue;
+}
+/* to mention all items except the first one */
+.classic-list:not(:first-of-type) {
+  color: green;
+}
+/* Here I exclude  */
+.classic-list:not(.react) {
+  font-style: italic;
+}
+.classic-list .react {
+  text-decoration: underline;
+}
+
+.classic-list li:nth-child(odd) {
+  background-color: #f0f0f0;
+}
+/* to choose the third child */
+.classic-list li:nth-of-type(3) {
+  background-color: #dcdcdc;
+}
+
+/* How to divide the items in the container */
+divide the width of item by percentage to get at the end 100%
+-- if you want 4 items in one row width:25%
+-- if you want 3 items in one row 100/3=33.33%
+  if you want to give one item width : 120 ,  you can use width: calc(100%-120px) for the other item
+
+/*===================== My Media Query=========================== */
+@media (max-width: 575px) {
+  .container {
+    max-width: 100%;
+  }
+  .para {
+    font-size: 14px;
+    text-align: center;
+  }
+  .visible-sm {
+    display: block;
+  }
+  .hidden-sm {
+    display: none;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .container {
+    max-width: 540px;
+  }
+  .para {
+    font-size: 16px;
+  }
+  .visible-md {
+    display: block;
+  }
+  .hiddeen-md {
+    display: none;
+  }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .container {
+    max-width: 720px;
+  }
+  .para {
+    font-size: 18px;
+  }
+  .visible-lg {
+    display: block;
+  }
+  .hidden-lg {
+    display: none;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .container {
+    max-width: 960px;
+  }
+  .para {
+    font-size: 20px;
+  }
+  .visible-lg {
+    display: block;
+  }
+  .hidden-lg {
+    display: none;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .container {
+    max-width: 1140px;
+  }
+  .para {
+    font-size: 22px;
+  }
+  .visible-lg {
+    display: block;
+  }
+  .hidden-lg {
+    display: none;
+  }
+}
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+  .para {
+    font-size: 24px;
+  }
+  .visible-lg {
+    display: block;
+  }
+  .hidden-lg {
+    display: none;
+  }
+}
